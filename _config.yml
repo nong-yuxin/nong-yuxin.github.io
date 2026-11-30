@@ -6,10 +6,10 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "季诺澄"
-description              : "智能车实验室"
-repository               : "coffeageno/coffeageno.github.io"
-google_scholar_stats_use_cdn : false
+title                    : "农育新"
+description              : "糖脂代谢调控"
+repository               : "nong-yuxin/nong-yuxin.github.io"
+google_scholar_stats_use_cdn : true
 
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
@@ -21,14 +21,14 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "季诺澄"
+  name             : "农育新"
   avatar           : "images/personal_photo.png"
-  bio              : "上海交通大学"
-  location         : "中国 上海"
+  bio              : "苏州大学"
+  location         : "中国 苏州"
   employer         : 
   pubmed           : 
   googlescholar    : # "https://scholar.google.com/citations?user=MqexJk0AAAAJ"
-  email            : "coffeageno@sjtu.edu.cn"
+  email            : "yuxinnong@foxmail.com"
   researchgate     : # "https://www.researchgate.net/profile/Jian-Tang-53"
   uri              : 
   bitbucket        :
@@ -37,7 +37,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : "coffeageno"
+  github           : "nong-yuxin"
   google_plus      :
   keybase          :
   instagram        :
@@ -45,7 +45,7 @@ author:
   lastfm           :
   linkedin         : # e.g., "linkedin username"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : # "https://orcid.org/0000-0001-9658-209X"
+  orcid            : "https://orcid.org/0000-0001-8217-2460"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
